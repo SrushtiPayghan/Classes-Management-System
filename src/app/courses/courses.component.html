@@ -1,0 +1,137 @@
+
+<!--Navbar-->
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/Think-logo.jpg" alt="Logo" />
+  </div>
+
+  <input type="checkbox" id="menu-toggle" />
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <div class="nav-container">
+    <ul class="nav-links">
+      <li><a routerLink="/home">Home</a></li>
+      <li><a routerLink="/about">About</a></li>
+      <li><a routerLink="/courses">Courses</a></li>
+      <li><a routerLink="/gallery">Gallery</a></li>
+      <li><a routerLink="/contact">Contact</a></li>
+    </ul>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+</nav>
+
+<!--image-->
+<div class="container-fluid">
+  <img src="assets/courses.webp" class="img-fluid" alt="Courses" style="width: 100%; height: 600px; object-fit: cover;">
+
+<!--cards-->
+<div class="container">
+    <h1 style="color: red;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;text-align: center;font-weight: bold;margin-top: 20px;">*Languages*</h1>
+  
+     <div class="row g-3">
+        <div class="col-md-3 mb-4" *ngFor="let data of courseyData" style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';">
+            <div class="card">
+         <img [src]="'http://localhost:5242/CourseImages/' + data.image"  style="height: 180px; width: 100%;">
+    </div>
+      
+          <!-- <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/css.png" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px;  " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/js.png" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/bootstrap.jpeg" height="180px" width="100%" />  
+        </div>
+    </div>
+ 
+    <div class="row">
+        <div class="col-3" style="margin-left: 20px;height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/angular.png" height="180px" width="100%" />  
+        </div>
+
+          <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/asp.jpeg" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px;  " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/mongodb.png" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/mysql.jpeg" height="180px" width="100%" />  
+        </div>
+    </div>
+
+   
+    <div class="row">
+        <div class="col-3" style="margin-left: 20px; height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/node.png" height="180px" width="100%" />  
+        </div>
+
+          <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/oracle.jpeg" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px;  " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/python.png" height="180px" width="100%" />  
+        </div>
+            
+         <div class="col-3 " style="height:180px ;width:300px ;cursor: pointer;background-color: white; box-shadow: 3px 3px 10px 10px lightgray; border-radius: 10px;margin-top: 50px; margin-left: 28px; " onmouseover="this.style.transform='scale(1.1)'; this.style.transition='transform 0.3s';" onmouseout="this.style.transform='scale(1)';" >
+           <img src="assets/react.png" height="180px" width="100%" />  
+        </div>
+    </div> -->
+
+</div>
+</div></div></div>
+<!--Footer-->
+
+   <div class="container-fluid p-5 bg-dark text-white mt-5">
+    <div class="row">
+        <div class="col-4">
+            <h2 class="mt-5">About</h2>
+            <div class="row mt-4">
+                <div class="col-1">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="col-11">
+                    <p>Open Hours of Government: Mon - Sat: 09.00 am. - 06.00 pm</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-1">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="col-11">
+                    <p>3rd Floor,Shatabdi Building,B Wing ,Khedekar Industry, Narhe Pune 411041</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-1">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="col-11">
+                    <p> +91 8484062100</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="col-4 text-center">
+           <h2 class="mt-5">Courses</h2>
+           <p class="mt-3"><b>Frontend</b> </p>
+           <P><b>Backend</b></P>
+           <p><b>FullStack</b></p>
+
+        </div>
+        <div class="col-4">
+            <img src="assets/Think-logo.jpg" style="height: 200px;width: 200px;"/>
+        </div>
+    </div>
+</div>
+
+
+

@@ -1,0 +1,21 @@
+
+<form [formGroup]="imageForm" (ngSubmit)="OnSubmit()" enctype="multipart/form-data">
+                <h2 class="text-center font-weight-bold" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;font-weight: bold;"> Add Image</h2> 
+        - <label class="mb-2 mt-4"> Image : </label>
+               <input type="file" (change)="handleFileInput($any($event.target).files)" class="form-control" name="Image" formControlName="image">
+
+                <span style="color: red;" *ngIf="image && image.errors?.['required'] && image.touched">This field is required.</span><br>
+                
+            
+
+                <div class="row">
+                    <div class="col-6 md-3">
+                        <button class="btn btn-primary btn1 mt-3 btn-block" type="submit" [disabled]="imageForm.invalid">{{data ? 'Edit' : 'Submit'}}</button>
+                    </div>
+                    <div class="col-6 md-3">
+                        <button class="btn btn-danger btn1 mt-3 btn-block" type="button" [mat-dialog-close]="false">Cancel</button>
+                    </div> 
+                </div>   
+                </form>
+          
+         <img [src]="imageUrl"  alt="Your Image" class="img-fluid mt-3" *ngIf="imageUrl" height="100px" width="100px" style="margin-left: 120px;">

@@ -1,0 +1,195 @@
+<!--Navbar-->
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/Think-logo.jpg" alt="Logo" />
+  </div>
+
+  <input type="checkbox" id="menu-toggle" />
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <div class="nav-container">
+    <ul class="nav-links">
+      <li><a routerLink="/home">Home</a></li>
+      <li><a routerLink="/about">About</a></li>
+      <li><a routerLink="/courses">Courses</a></li>
+      <li><a routerLink="/gallery">Gallery</a></li>
+      <li><a routerLink="/contact">Contact</a></li>
+    </ul>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+</nav>
+
+<!--About Component-->
+<!--img-->
+<div class="container-fluid">
+  <img src="assets/about.jpg" class="img-fluid" alt="About Us" style="width: 100%; height: 600px; object-fit: cover;">
+</div>
+<!--cards-->
+
+   <div class="container">
+    <div class="row">
+      <div class="col-md-4 ">
+        <div class="card mt-5" style="width: 18rem;">
+          <img src="assets/static.jpeg" class="card-img-top" alt="Static Websites">
+          <div class="card-body">
+            <h5 class="card-title text-center nane">Static Websites</h5>
+            <p class="card-text " style="text-align: justify; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Crafting stunning static websites that captivate and engage.
+              Elevate your online presence with our expert design and development services.
+              Our solutions are crafted for performance and usability.
+              Explore simplicity and sophistication with our tailored static web solutions.</p> 
+    </div>
+
+   </div>
+   </div>
+
+<div class="col-md-4">
+        <div class="card mt-5" style="width: 18rem;">
+          <img src="assets/web2.png" class="card-img-top" alt="Static Websites">
+          <div class="card-body">
+            <h5 class="card-title text-center">Web Development</h5>
+            <p class="card-text" style="text-align: justify;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;" >Empowering businesses with custom web applications.
+                        Our solutions combine innovation and usability, delivering scalable and intuitive platforms that drive growth and efficiency.
+                        Explore the future of digital transformation with our expert development team.</p> 
+    </div>
+
+   </div>
+   </div>
+
+
+   <div class="col-md-4">
+        <div class="card mt-5" style="width: 18rem;">
+          <img src="assets/desktop.jpeg" class="card-img-top" alt="Static Websites">
+          <div class="card-body">
+            <h5 class="card-title text-center">Desktop Applications</h5>
+            <p class="card-text" style="text-align: justify; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Building powerful desktop applications tailored to your needs.
+                        Our solutions are crafted for performance and usability, enhancing productivity and user experience.
+                        Discover the possibilities of custom desktop software with our expert development team.</p> 
+    </div>
+
+   </div>
+   </div>
+
+   </div>
+   </div>
+<!--other-->
+   <div class="container mt-5">
+    <div class="row">
+        <div class="col-6">
+            <img src="assets/frontend.jpeg" style="height: 300px;width: 100%; box-shadow:1px 1px 1px 1px lightgray " />
+        </div>
+        <div class="col-6">
+            <p style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+                A front-end development course typically covers the foundational languages and frameworks used to build the user-facing part of websites and applications.
+                These courses teach you how to create the visual layout, user interface, and overall user experience of a website.
+                Expect to learn HTML, CSS, JavaScript, and potentially one or more front-end frameworks like React, Angular, or Vue.js.<br />
+                <b> Front-end Frameworks/Libraries:</b> Popular choices include React, Angular, and Vue.js, which help with building complex user interfaces and managing application state.<br />
+                <b>HTML (HyperText Markup Language): </b> The foundational language for structuring web content.
+                <b>CSS (Cascading Style Sheets): </b>Used to style the visual appearance of web pages.
+                <b>JavaScript: </b>Adds interactivity and dynamic behavior to websites.
+
+            </p>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-6">
+            <p style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">A backend course equips individuals with the skills to build and manage the server-side of web applications, focusing on logic, databases, and server-side operations. 
+                These courses typically cover programming languages like Python, Java, and Node.js, database management with SQL and NoSQL solutions, and API development.<br />
+                <b> Programming Languages:</b> Python, Java, Node.js, PHP.<br />
+                <b>Databases:</b> SQL (MySQL, PostgreSQL) and NoSQL (MongoDB).<br />
+                <b> API Development:</b> Building and integrating APIs for communication between different parts of an application.<br />
+                <b> Server-Side Logic:</b> Understanding how the backend processes user requests and manages data.
+            </p>
+        </div>
+        <div class="col-6">
+            <img src="assets/backend.jpeg" style="height: 300px;width: 100%; box-shadow:1px 1px 1px 1px lightgray " />
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-6">
+            <img src="assets/fullstack.webp" style="height: 300px;width: 100%; box-shadow:1px 1px 1px 1px lightgray "/>
+        </div>
+        <div class="col-6">
+            <p style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">A full-stack development course equips individuals with the skills to build both the front-end and back-end of web applications, covering technologies like HTML, CSS, JavaScript, server-side languages (e.g., Python, Node.js), and database management. 
+                These courses are designed to prepare individuals for roles as full-stack developers, who are in high demand due to the comprehensive nature of their skill set. <br />
+                <b> Full-Stack Development Process:</b>
+                The course will cover the entire process of designing, creating, testing, and deploying a web application.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!--Languages-->
+   <div class="container-fluid">
+    <h2 style="text-align: center;font-weight: bold;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;margin-top: 50px;color: red;">Languages which we provide classes...</h2>
+    <marquee scrollamount="30">
+      <div class="carousel">
+        <div class="client-banner">
+          <img src="assets/html.jpg" height="150px"/>
+          <img src="assets/css.png" height="150px"/>
+          <img src="assets/bootstrap.jpeg" height="150px" />
+          <img src="assets/js.png" height="150px" />
+          <img src="assets/angular.png" height="150px" />
+          <img src="assets/react.png" height="150px" />
+          <img src="assets/node.png" height="150px" />
+          <img src="assets/python.png" height="150px" />
+          <img src="assets/mysql.jpeg" height="150px" />
+          <img src="assets/mongodb.png" height="150px" />
+          <img src="assets/oracle.jpeg" height="150px" />
+        </div>
+        </div>
+       
+    </marquee>
+   </div>
+
+<!--Footer-->
+
+   <div class="container-fluid p-5 bg-dark text-white mt-4">
+    <div class="row">
+        <div class="col-4">
+            <h2 class="mt-5">About</h2>
+            <div class="row mt-4">
+                <div class="col-1">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="col-11">
+                    <p>Open Hours of Government: Mon - Sat: 09.00 am. - 06.00 pm</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-1">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="col-11">
+                    <p>3rd Floor,Shatabdi Building,B Wing ,Khedekar Industry, Narhe Pune 411041</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-1">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="col-11">
+                    <p> +91 8484062100</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="col-4 text-center">
+           <h2 class="mt-5">Courses</h2>
+           <p class="mt-3"><b>Frontend</b> </p>
+           <P><b>Backend</b></P>
+           <p><b>FullStack</b></p>
+
+        </div>
+        <div class="col-4">
+            <img src="assets/Think-logo.jpg" style="height: 200px;width: 200px;"/>
+        </div>
+    </div>
+</div>
+
+
+

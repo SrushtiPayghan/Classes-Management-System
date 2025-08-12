@@ -1,0 +1,55 @@
+/* Add in gallery.component.css or inline in styles */
+.gallery-container {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.image-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.user-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+  position: relative;
+}
+
+.user-image {
+  width: 100%;
+  height: auto;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.image-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+.image-table th, .image-table td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.image-table img {
+  border-radius: 4px;
+}
+.btn1{
+  width: 100%;
+}

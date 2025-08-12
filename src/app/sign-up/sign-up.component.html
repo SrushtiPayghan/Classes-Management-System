@@ -1,0 +1,44 @@
+
+
+<!-- <div class="signup-form">
+  <h2>Sign Up</h2>
+  <form (ngSubmit)="signup()">
+    <input [(ngModel)]="Username" name="Username" required placeholder="Username" />
+    <input [(ngModel)]="Password" name="Password" required type="Password" placeholder="Password" />
+    <button type="submit">Sign Up</button>
+  </form>
+  <a routerLink="/login">Already registered? Login</a>
+</div> -->
+<div class="signup-form">
+  <h2>📝 Sign Up</h2>
+  <form (ngSubmit)="signup()">
+    <!-- Username Field -->
+    <div class="input-group">
+      <span class="icon">👤</span>
+      <input
+        [(ngModel)]="Username"
+        name="Username"
+        required
+        placeholder="Username"
+      />
+    </div>
+
+    <!-- Password Field -->
+    <div class="input-group">
+      <span class="icon">🔒</span>
+      <input
+        [(ngModel)]="Password"
+        name="Password"
+        required
+        [type]="showPassword ? 'text' : 'password'"
+        placeholder="Password"
+      />
+      <span class="toggle-eye" (click)="togglePassword()">
+        {{ showPassword ? '🙈' : '👁️' }}
+      </span>
+    </div>
+
+    <button type="submit">Sign Up</button>
+  </form>
+  <a routerLink="/login">Already registered? Login</a>
+</div>

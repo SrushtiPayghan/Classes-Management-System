@@ -1,0 +1,219 @@
+/* .signup-form {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px 24px;
+  background: #fdfdfd;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  border-radius: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  margin-top: 180px;
+}
+
+.signup-form h2 {
+  margin-bottom: 22px;
+  color: #34495e;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-group .icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #34495e;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px 12px 36px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #28a745;
+  outline: none;
+  box-shadow: 0 0 6px rgba(40, 167, 69, 0.25);
+}
+
+
+.toggle-eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-form button:hover {
+  background-color: #218838;
+}
+
+.signup-form a {
+  display: block;
+  margin-top: 16px;
+  color: #28a745;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.signup-form a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .signup-form {
+    margin: 40px 16px;
+    padding: 24px;
+  }
+
+  .signup-form h2 {
+    font-size: 22px;
+  }
+} */
+
+:host {
+  display: block;
+  height: 100vh;
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small_2x/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+/* 📝 Signup Form Styles */
+.signup-form {
+  width: 420px;
+  padding: 30px 24px;
+  background: rgba(253, 253, 253, 0.92);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  border-radius: 14px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.signup-form h2 {
+  margin-bottom: 22px;
+  color: #34495e;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Input Group with Icon */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-group .icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #34495e;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px 12px 36px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #28a745;
+  outline: none;
+  box-shadow: 0 0 6px rgba(40, 167, 69, 0.25);
+}
+
+/* Eye Icon for Password */
+.toggle-eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-form button:hover {
+  background-color: #218838;
+}
+
+.signup-form a {
+  display: block;
+  margin-top: 16px;
+  color: #28a745;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.signup-form a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsive for Mobile */
+@media (max-width: 480px) {
+  .signup-form {
+    width: 90%;
+    padding: 24px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .signup-form h2 {
+    font-size: 22px;
+  }
+}

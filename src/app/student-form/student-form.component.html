@@ -1,0 +1,83 @@
+
+
+<div class="side">
+  <div class="row">
+    <div class="col-12">
+      <div class="card p-3">
+        <form [formGroup]="studentForm" (ngSubmit)="studentFormSubmit()">
+          <h3 class="text-center" style="font-weight: bold; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Add Student</h3>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+             <label>FullName:</label>
+              <input type="text" class="form-control" placeholder="Enter FullName" name="fullname" formControlName="fullname">
+              <span style="color: red;" *ngIf="fullname && fullname.errors?.['required'] && fullname.touched">This field is required.</span>
+            </div>
+
+            <div class="col-md-6">
+              <label>Mobile Number:</label>
+              <input type="text" class="form-control" placeholder="Enter Mobile Number" name="mobilenumber" formControlName="mobilenumber">
+              <span style="color: red;" *ngIf="mobilenumber && mobilenumber.errors?.['required'] && mobilenumber.touched">This field is required.</span>
+              <span style="color: red;" *ngIf="mobilenumber && mobilenumber.errors?.['pattern'] && mobilenumber.touched">Enter valid number.</span>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <label>Aadhar Number:</label>
+              <input type="text" class="form-control" placeholder="Enter Aadhar Number" name="adharnumber" formControlName="adharnumber">
+              <span *ngIf="adharnumber?.touched && adharnumber?.errors?.['required']" class="text-danger">This field is required.</span>
+              <span *ngIf="adharnumber?.touched && adharnumber?.errors?.['pattern']" style="color: red;">Enter valid number.</span>
+            </div>
+
+            <div class="col-md-6">
+              <label>Subject:</label>
+              <select name="subject" formControlName="subject" class="form-control">
+                <option selected>Choose Subject</option>
+                <option>Frontend</option>
+                <option>Backend</option>
+                <option>Fullstack</option>
+              </select>
+              <span *ngIf="subject?.touched && subject?.errors?.['required']" class="text-danger">This field is required.</span>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <label>Email:</label>
+              <input type="text" class="form-control" placeholder="Enter Email" name="email" formControlName="email">
+              <span style="color: red;" *ngIf="email && email.errors?.['required'] && email.touched">This field is required.</span>
+              <span *ngIf="email?.touched && email?.errors?.['email']" style="color: red;">Enter valid Email.</span>
+            </div>
+
+            <div class="col-md-6">
+              <label>DOB:</label>
+              <input type="date" class="form-control" placeholder="Enter DOB" name="dateofbirth" formControlName="dateofbirth">
+              <span style="color: red;" *ngIf="dateofbirth && dateofbirth.errors?.['required'] && dateofbirth.touched">This field is required.</span>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <label>Fees:</label>
+              <input type="text" class="form-control" placeholder="Enter Fees" name="fees" formControlName="fees">
+              <span style="color: red;" *ngIf="fees && fees.errors?.['required'] && fees.touched">This field is required.</span>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <button class="btn btn-primary btn1" type="submit" [disabled]="studentForm.invalid">{{data ? 'Edit' : 'Submit'}}</button>
+            </div>
+            <div class="col-md-6">
+              <button class="btn btn-danger btn1" type="button" [mat-dialog-close]="false">Cancel</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+

@@ -1,0 +1,95 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 250px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100vh; /* full height */
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin-bottom: 50px;
+  font-size: 32px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Navigation List */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+}
+
+/* Link Styling */
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #1abc9c;
+  transform: translateX(5px);
+}
+
+/* Logout Button Styling */
+.sidebar button {
+  background-color: white;
+  color: #e74c3c;
+  border: 2px solid #e74c3c;
+  padding: 12px 24px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, color 0.3s ease;
+}
+
+.sidebar button:hover {
+  background-color: #e74c3c;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Main Content Styling */
+.main-content {
+  flex: 1;
+  height: 100vh; /* full height */
+  background-color: #ecf0f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+/* Image Styling */
+.welcome-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  box-shadow: none;
+}
